@@ -1,0 +1,51 @@
+{
+  "models": [
+    {
+      "name": "DAION Summarizer",
+      "ipfs": "ipfs://QmY7shRKwGQy5Jt1aFoGUuhjZPtnnep6EUtP4Zk9BX1UiU",
+      "modelHash": "0x28546f8b6ff0d4daefb5efaae413bb29211bc70faf9d01ba90e0b3af4f68f037",
+      "baselineHash": "0x74c85f05c5be93f40cfa4322f11119086e7d5bb9d44c9afac3b8bc2cc1e56b3e",
+      "priceTon": 0.1,
+      "valueTon": 0.25,
+      "notes": "Open-source LLM tuned for DAO proposal summaries"
+    },
+    {
+      "name": "DAION Code Reviewer",
+      "ipfs": "ipfs://QmZRg93KnjxotcGQx6gkfS1Z3i4HS7n8pPpy8L3mfN9Gsf",
+      "modelHash": "0x5dbd73fdc0b0f61adf7c2c739d9ae60a1dd55cf1a3c0fe93f579dc8ac145f6d2",
+      "baselineHash": "0x19bca43adf80d2886c9a18486bb6b8489e8d0d7f3b9e61bf8130f89b4519ce42",
+      "priceTon": 0.18,
+      "valueTon": 0.35,
+      "notes": "Runs lint/security checks with JSON diff output"
+    },
+    {
+      "name": "DAION Alpha Blend",
+      "ipfs": "ipfs://QmPG3XisX3JWqdWZ4v3F8Z7V9GME5N1eUqh1J8THubemap",
+      "modelHash": "0xe9b4cbaff39ef45c62dc026a0a85a8760fb78c666f19c20c8158cd4de52ffd12",
+      "baselineHash": "0x4631f8e56c487aeed4d55f57e7e795054b7878707a721f224d701ca61499b1a0",
+      "priceTon": 0.22,
+      "valueTon": 0.4,
+      "notes": "Ensemble inference for dispute resolution"
+    }
+  ],
+  "nodes": [
+    {
+      "alias": "oracle-alpha",
+      "pubkey": "0x0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+      "stakeTon": 1,
+      "notes": "Primary oracle (REQUEST_MNEMONIC)"
+    },
+    {
+      "alias": "oracle-beta",
+      "pubkey": "0xabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcdabcd",
+      "stakeTon": 1.5,
+      "notes": "Secondary oracle with higher stake"
+    },
+    {
+      "alias": "oracle-gamma",
+      "pubkey": "0x9988776655443322110099887766554433221100998877665544332211009988",
+      "stakeTon": 1.2,
+      "notes": "Backup oracle for redundancy"
+    }
+  ]
+}

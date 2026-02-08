@@ -1,0 +1,11 @@
+{
+  "projects": [
+    { "name": "DaionRegistry", "path": "contracts/DaionRegistry.tact", "output": "build" },
+    { "name": "ModelRegistry", "path": "contracts/ModelRegistry.tact", "output": "build" },
+    { "name": "NodeRegistryV2", "path": "contracts/NodeRegistryV2.tact", "output": "build" },
+    { "name": "RequestManagerV2", "path": "contracts/RequestManagerV2.tact", "output": "build" },
+    { "name": "EconomicsManager", "path": "contracts/EconomicsManager.tact", "output": "build" },
+    { "name": "StakingPool", "path": "contracts/StakingPool.tact", "output": "build" },
+    { "name": "InsurancePool", "path": "contracts/InsurancePool.tact", "output": "build" }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "name": "daion-mvp",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "npx @ton/blueprint build --all",
+    "test": "npx jest --config jest.config.cjs --runInBand",
+    "fuzz": "node scripts/fuzz.js",
+    "analyze": "npx @ton/blueprint snapshot --label=audit",
+    "deploy": "npx ts-node scripts/deploy.ts",
+    "bootstrap": "npx ts-node scripts/bootstrap-registry.ts",
+    "add-model": "npx ts-node scripts/add-model.ts",
+    "add-node": "npx ts-node scripts/add-node.ts",
+    "request": "npx ts-node scripts/request.ts",
+    "update-economics": "npx ts-node scripts/update-economics.ts",
+    "governance-setup": "npx ts-node scripts/governance-setup.ts",
+    "dao-wire": "npx ts-node scripts/dao-wire.ts",
+    "set-moderation": "npx ts-node scripts/set-moderation.ts",
+    "wire": "npx ts-node scripts/wire-contracts.ts",
+    "verify-links": "npx ts-node scripts/verify-links.ts",
+    "oracle": "npx ts-node oracle/index.ts",
+    "health-oracle": "npx ts-node oracle/healthOracle.ts",
+    "indexer": "npx ts-node scripts/indexer.ts",
+    "audit-report": "npx ts-node scripts/audit-report.ts",
+    "typecheck": "npx tsc --noEmit",
+    "check-env": "npx ts-node scripts/check-env.ts"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "openai": "^6.8.1",
+    "pino": "^10.1.0"
+  },
+  "devDependencies": {
+    "@tact-lang/compiler": "^1.0.0",
+    "@ton/blueprint": "0.41.0",
+    "@ton/core": "0.62.0",
+    "@ton/sandbox": "0.37.1",
+    "@ton/crypto": "3.3.0",
+    "@ton/ton": "16.0.0",
+    "@ton-community/func-js": "^0.6.0",
+    "@ton/tolk-js": "^0.7.0",
+    "typescript": "^5.4.5",
+    "ts-node": "^10.9.2",
+    "ts-jest": "^29.1.2",
+    "jest": "^29.6.4",
+    "@types/jest": "^29.5.3"
+  }
+}

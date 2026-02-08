@@ -1,0 +1,6 @@
+node_modules/
+.env
+build/
+reports/
+health-oracle-state.json
+indexer-state.json
